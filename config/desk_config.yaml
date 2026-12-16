@@ -1,0 +1,26 @@
+﻿desk:
+  name: Forex AI Trading Desk
+  autonomy_level: L1_PAPER
+  gemini_model: gemini-3.5-flash-lite
+
+account:
+  starting_balance_usd: 10000.0
+  risk_per_trade_pct: 1.0
+  max_daily_loss_pct: 3.0
+  max_open_positions: 3
+  min_rr_ratio: 2.0
+
+markets:
+  pairs:
+    - EUR/USD
+    - GBP/USD
+    - USD/JPY
+  timeframe: 1h
+  lookback_period: 60d
+
+strategy:
+  fast_ema: 20
+  slow_ema: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_sl_multiplier: 1.5
