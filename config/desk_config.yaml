@@ -1,7 +1,9 @@
-﻿desk:
+desk:
   name: Forex AI Trading Desk
-  autonomy_level: L1_PAPER
+  autonomy_level: L2_CONFIRM    # Options: L0_WATCH | L1_PAPER | L2_CONFIRM
   gemini_model: gemini-3.5-flash-lite
+  max_spread_pips: 2.5          # Guardrail: block entries if MT5 spread exceeds 2.5 pips
+  symbol_suffix: m              # Exness Standard accounts use 'm' (EURUSDm); Pro/Raw use ''
 
 account:
   starting_balance_usd: 10000.0
